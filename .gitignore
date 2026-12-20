@@ -1,0 +1,16 @@
+# Python environment (rebuild with: uv sync)
+.venv/
+
+# Temporary files created by Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+
+# DuckDB database files (rebuilt by our scripts)
+*.duckdb
+*.duckdb.wal
+
+# Raw data: large, fetched by the download script
+data/raw/
+
+# Private working notes
+private_notes/
