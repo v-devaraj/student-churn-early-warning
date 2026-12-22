@@ -6,3 +6,8 @@ dependencies = [
     "duckdb>=2.0.1",
     "requests>=2.34.2",
 ]
+
+[dependency-groups]
+dev = [
+    "duckdb-cli>=2.0.1",
+]
