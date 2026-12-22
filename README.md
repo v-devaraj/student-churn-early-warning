@@ -28,7 +28,7 @@ uv run python scripts/download_data.py
 uv run python scripts/load_raw_data.py
 
 # 5. Calculate the churn rates
-uv run duckdb oulad.duckdb < sql/00_churn_reconciliation.sql
+uv run duckdb -box oulad.duckdb < sql/00_churn_reconciliation.sql
 ```
 
 Step 5 should show an overall withdrawal rate of 30.9% and an in-course churn rate
